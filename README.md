@@ -1,1 +1,2 @@
-# necrosis-pathologist-questionnaire
+# Necrosis Pathologist Questionnaire
+To complete the survey, double click **click_me.html** in your file explorer to open it in your browser. You will select a folder to save a temporary JSON file as you go, as well as a CSV at the end with the finalized results.
