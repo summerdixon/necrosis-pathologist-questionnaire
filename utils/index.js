@@ -1,4 +1,4 @@
-const IMAGE_FOLDER = "images";
+const IMAGE_FOLDER = "utils/images";
 const IMAGE_PREFIX = "img_";
 const IMAGE_EXTENSIONS = ["jpeg", "jpg", "png", "tif", "tiff"];
 let imagePaths = [];
